@@ -1,0 +1,13 @@
+# MQTT credentials
+passwd
+dashboard/secrets.js
+
+# ESP32 credentials
+esp32/SecureMQTT/include/secrets.h
+
+# PlatformIO generated files
+esp32/SecureMQTT/.pio/
+
+# System files
+.DS_Store
+Thumbs.db

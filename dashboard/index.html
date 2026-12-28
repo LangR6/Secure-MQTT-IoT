@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Secure MQTT Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="dashboard">
+        <h1>Secure MQTT Dashboard</h1>
+        <p>Monitoring Sensor IoT Real-Time</p>
+
+        <div id="status" class="status">
+            Menghubungkan ke MQTT Broker...
+        </div>
+
+        <section class="sensor-container">
+            <div class="sensor-card">
+                <h2>Suhu</h2>
+                <div class="value">
+                    <span id="temperature">--</span> °C
+                </div>
+            </div>
+
+            <div class="sensor-card">
+                <h2>Kelembapan</h2>
+                <div class="value">
+                    <span id="humidity">--</span> %
+                </div>
+            </div>
+        </section>
+
+        <p id="last-update">Belum ada data diterima</p>
+    </main>
+
+    <script src="https://unpkg.com/mqtt/dist/mqtt.min.js"></script>
+    <script src="secrets.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
