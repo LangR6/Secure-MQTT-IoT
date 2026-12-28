@@ -4,9 +4,9 @@
 #include <DHT.h>
 #include "secrets.h"
 
-// Konfigurasi sensor DHT22
+// Konfigurasi sensor DHT11
 #define DHT_PIN 4
-#define DHT_TYPE DHT22
+#define DHT_TYPE DHT11
 
 DHT dht(DHT_PIN, DHT_TYPE);
 
@@ -92,7 +92,7 @@ void loop() {
         float kelembapan = dht.readHumidity();
 
         if (isnan(suhu) || isnan(kelembapan)) {
-            Serial.println("Gagal membaca sensor DHT22!");
+            Serial.println("Gagal membaca sensor DHT11!");
             return;
         }
 
